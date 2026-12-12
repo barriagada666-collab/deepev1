@@ -2,7 +2,6 @@
 
 [![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&labelColor=1e3a8a&logo=python&logoColor=white)](https://github.com/barriagada666-collab) [![Jupyter](https://img.shields.io/badge/Jupyter-f37626?style=for-the-badge&labelColor=7f1d1d&logo=jupyter&logoColor=white)](https://github.com/barriagada666-collab)
 
-
 Cuaderno de evaluación de **Deep Learning**: clasificación de imágenes de moda con una red neuronal tipo **Perceptrón Multicapa (MLP)**.
 
 ## Objetivo

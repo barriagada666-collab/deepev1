@@ -1,6 +1,6 @@
 # deepev1
 
-[![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logoColor=white&logo=python)](https://github.com/barriagada666-collab) [![Jupyter](https://img.shields.io/badge/Jupyter-f37626?style=for-the-badge&logoColor=white&logo=jupyter)](https://github.com/barriagada666-collab)
+[![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&labelColor=1e3a8a&logo=python&logoColor=white)](https://github.com/barriagada666-collab) [![Jupyter](https://img.shields.io/badge/Jupyter-f37626?style=for-the-badge&labelColor=7f1d1d&logo=jupyter&logoColor=white)](https://github.com/barriagada666-collab)
 
 
 Cuaderno de evaluación de **Deep Learning**: clasificación de imágenes de moda con una red neuronal tipo **Perceptrón Multicapa (MLP)**.
@@ -23,7 +23,7 @@ Entrenar y evaluar un modelo capaz de identificar prendas de vestir a partir de 
 
 Abrir el cuaderno directamente en Colab:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/barriagada666-collab/deepev1/blob/main/evaluacion_1_deep_learning.ipynb)
+[![Open in Colab](https://img.shields.io/badge/Open%20in-Colab-f9ab00?style=for-the-badge&labelColor=78350f&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/barriagada666-collab/deepev1/blob/main/evaluacion_1_deep_learning.ipynb)
 
 También se puede ejecutar localmente con Jupyter y TensorFlow instalados:
 

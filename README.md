@@ -1,5 +1,8 @@
 # deepev1
 
+[![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logoColor=white&logo=python)](https://github.com/barriagada666-collab) [![Jupyter](https://img.shields.io/badge/Jupyter-f37626?style=for-the-badge&logoColor=white&logo=jupyter)](https://github.com/barriagada666-collab)
+
+
 Cuaderno de evaluación de **Deep Learning**: clasificación de imágenes de moda con una red neuronal tipo **Perceptrón Multicapa (MLP)**.
 
 ## Objetivo
